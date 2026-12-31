@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -6,388 +5,1214 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>For My Jaanuuu ❤️</title>
 
-<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,600&display=swap" rel="stylesheet">
 
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-html,body{width:100%;height:100%;overflow:hidden}
-body{
- font-family:'Poppins',sans-serif;
- color:#344b70;
- background-color:#dceaff;
- background-image:
- linear-gradient(90deg,rgba(255,255,255,.48) 50%,transparent 50%),
- linear-gradient(rgba(255,255,255,.48) 50%,transparent 50%);
- background-size:32px 32px;
-}
-.page{
- display:none;
- height:100svh;
- width:100%;
- padding:18px 14px 65px;
- align-items:center;
- justify-content:center;
- position:relative;
- overflow:hidden;
-}
-.page.active{display:flex}
-.paper{
- width:min(850px,96%);
- max-height:calc(100svh - 95px);
- overflow:hidden;
- background:#fffdf9;
- border:3px solid #a9c7ef;
- border-radius:22px;
- padding:clamp(20px,4vh,45px);
- text-align:center;
- box-shadow:0 10px 30px #718dbb45;
- position:relative;
-}
-h1{
- font-family:'Pacifico',cursive;
- color:#628bc8;
- font-size:clamp(2.2rem,7vh,5rem);
- margin-bottom:12px;
-}
-h2{
- font-family:'Playfair Display',serif;
- color:#628bc8;
- font-size:clamp(1.7rem,4.5vh,3rem);
- margin-bottom:15px;
-}
-p{
- font-size:clamp(.9rem,1.8vh,1.1rem);
- line-height:1.6;
- margin:10px 0;
-}
-button{
- border:0;
- background:#719bd5;
- color:white;
- padding:12px 25px;
- border-radius:25px;
- font-family:inherit;
- font-weight:600;
- cursor:pointer;
- margin:8px;
- font-size:1rem;
- box-shadow:0 4px 10px #718dbb45;
-}
-button:hover{background:#527dbd}
-.sticker{
- font-size:2.5rem;
- margin:8px;
-}
-.envelope{
- font-size:clamp(6rem,18vh,10rem);
- margin:10px;
-}
-.letter{
- text-align:left;
- max-width:750px;
- margin:auto;
-}
-.letter p{
- font-size:clamp(.95rem,2vh,1.2rem);
- line-height:1.65;
- margin:13px 0;
-}
-.sign{
- font-family:'Pacifico',cursive;
- color:#628bc8;
- font-size:2rem;
- text-align:right;
- margin-top:15px;
-}
-.choices{margin-top:20px}
-#noBtn{background:#aab8ce}
-.calendar{
- max-width:520px;
- margin:15px auto;
- background:#f0f6ff;
- padding:18px;
- border-radius:15px;
-}
-.month{
- font-weight:700;
- font-size:1.4rem;
- margin-bottom:12px;
-}
-.days{
- display:grid;
- grid-template-columns:repeat(7,1fr);
- gap:6px;
-}
-.days span{
- background:white;
- padding:10px 3px;
- border-radius:8px;
- font-size:.9rem;
-}
-.days .special{
- background:#719bd5;
- color:white;
- font-weight:bold;
-}
-.gifts{
- display:grid;
- grid-template-columns:repeat(3,1fr);
- gap:15px;
- margin:20px auto;
- max-width:600px;
-}
-.gift{
- background:#edf4ff;
- border:2px dashed #a3bee7;
- border-radius:15px;
- padding:20px 8px;
- cursor:pointer;
-}
-.gift span{
- display:block;
- font-size:3rem;
- margin-bottom:8px;
-}
-.gift p{font-size:.85rem}
-.certificate{
- border:7px double #a8c4e8;
- padding:25px;
- background:#fffefa;
-}
-.certificate h2{font-family:'Pacifico',cursive}
-.firework{
- position:absolute;
- font-size:2rem;
- pointer-events:none;
- animation:fall linear forwards;
- top:-50px;
-}
-@keyframes fall{
- 0%{transform:translateY(-10vh) rotate(0deg);opacity:1}
- 100%{transform:translateY(115vh) rotate(720deg);opacity:0}
-}
-nav{
- position:fixed;
- bottom:10px;
- left:50%;
- transform:translateX(-50%);
- display:flex;
- gap:7px;
- background:#ffffffd9;
- padding:7px 12px;
- border-radius:25px;
- z-index:10;
-}
-nav button{
- margin:0;
- padding:0;
- width:30px;
- height:30px;
- font-size:.8rem;
-}
-@media(max-width:650px){
- .paper{padding:17px 14px}
- .letter p{font-size:clamp(.85rem,1.9vh,1rem);line-height:1.5}
- .gifts{gap:7px}
- .gift{padding:12px 5px}
- .gift span{font-size:2.2rem}
- .gift p{font-size:.7rem}
- .days{gap:3px}
- .days span{padding:6px 1px;font-size:.75rem}
- nav{bottom:7px;gap:5px}
- nav button{width:27px;height:27px}
-}
+  :root {
+    --bg-gingham: #dceaff;
+    --bg-gingham-stripe: rgba(255, 255, 255, 0.5);
+    --paper-bg: #fffdf9;
+    --paper-cream: #fffaf0;
+    --border-blue: #a9c7ef;
+    --accent-blue: #628bc8;
+    --accent-blue-dark: #4b73b0;
+    --btn-blue: #719bd5;
+    --btn-blue-hover: #527dbd;
+    --text-main: #344b70;
+    --text-muted: #5b7399;
+    --gold-seal: #e2b857;
+    --gold-seal-dark: #b98c2c;
+    --shadow-soft: 0 14px 36px rgba(98, 139, 200, 0.22), 0 4px 12px rgba(98, 139, 200, 0.12);
+    --shadow-btn: 0 6px 14px rgba(113, 141, 187, 0.35);
+    --radius-card: 24px;
+    --radius-pill: 999px;
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  html, body {
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+  }
+
+  body {
+    font-family: 'Poppins', sans-serif;
+    color: var(--text-main);
+    background-color: var(--bg-gingham);
+    background-image:
+      linear-gradient(90deg, var(--bg-gingham-stripe) 50%, transparent 50%),
+      linear-gradient(var(--bg-gingham-stripe) 50%, transparent 50%);
+    background-size: 32px 32px;
+    position: relative;
+  }
+
+  /* Ambient softly floating hearts & sparkles */
+  .bg-ambient {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+  }
+
+  .bg-float {
+    position: absolute;
+    bottom: -40px;
+    opacity: 0.32;
+    animation: floatUp linear infinite;
+    user-select: none;
+  }
+
+  @keyframes floatUp {
+    0% {
+      transform: translateY(0) translateX(0) rotate(0deg);
+      opacity: 0;
+    }
+    15% { opacity: 0.4; }
+    85% { opacity: 0.28; }
+    100% {
+      transform: translateY(-115vh) translateX(22px) rotate(360deg);
+      opacity: 0;
+    }
+  }
+
+  /* Canvas for Page 9 fireworks */
+  #fxCanvas {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+  }
+
+  /* Pages with smooth fade + scale + slide transitions */
+  .page {
+    position: fixed;
+    inset: 0;
+    height: 100svh;
+    min-height: 100svh;
+    max-height: 100svh;
+    width: 100%;
+    padding: 20px 14px 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(18px) scale(0.97);
+    transition:
+      opacity 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+      transform 0.42s cubic-bezier(0.22, 1, 0.36, 1),
+      visibility 0.42s;
+    z-index: 1;
+    overflow: hidden;
+  }
+
+  .page.active {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0) scale(1);
+    z-index: 3;
+  }
+
+  /* Keepsake Paper Card */
+  .paper {
+    width: min(960px, 96%);
+    max-height: calc(100svh - 102px);
+    overflow-y: auto;
+    overflow-x: hidden;
+    background: var(--paper-bg);
+    border: 3px solid var(--border-blue);
+    border-radius: var(--radius-card);
+    padding: clamp(20px, 3.8vh, 42px) clamp(18px, 4vw, 48px);
+    text-align: center;
+    box-shadow: var(--shadow-soft), inset 0 0 0 5px rgba(169, 199, 239, 0.14);
+    position: relative;
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-blue) transparent;
+  }
+
+  .paper::-webkit-scrollbar { width: 6px; }
+  .paper::-webkit-scrollbar-thumb {
+    background-color: var(--border-blue);
+    border-radius: 99px;
+  }
+
+  /* Decorative pastel washi tape strip */
+  .paper::before {
+    content: "";
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-1.5deg);
+    width: 96px;
+    height: 22px;
+    background: rgba(169, 199, 239, 0.58);
+    border-left: 2px dashed rgba(255, 255, 255, 0.85);
+    border-right: 2px dashed rgba(255, 255, 255, 0.85);
+    border-radius: 3px;
+    box-shadow: 0 2px 6px rgba(98, 139, 200, 0.18);
+    pointer-events: none;
+  }
+
+  /* Typography */
+  h1 {
+    font-family: 'Pacifico', cursive;
+    color: var(--accent-blue);
+    font-size: clamp(2.1rem, 6.2vh, 4.4rem);
+    line-height: 1.2;
+    margin-bottom: 10px;
+    text-shadow: 0 3px 0 rgba(169, 199, 239, 0.35);
+  }
+
+  h2 {
+    font-family: 'Playfair Display', serif;
+    color: var(--accent-blue);
+    font-size: clamp(1.6rem, 4.2vh, 2.75rem);
+    line-height: 1.2;
+    margin-bottom: 12px;
+  }
+
+  p {
+    font-size: clamp(0.9rem, 1.8vh, 1.08rem);
+    line-height: 1.6;
+    margin: 8px 0;
+  }
+
+  .sticker {
+    font-size: clamp(1.8rem, 3.6vh, 2.4rem);
+    letter-spacing: 6px;
+    margin-bottom: 6px;
+    user-select: none;
+  }
+
+  /* Buttons */
+  button {
+    border: 0;
+    background: linear-gradient(135deg, #7da6df 0%, var(--btn-blue) 100%);
+    color: #ffffff;
+    padding: 11px 25px;
+    border-radius: var(--radius-pill);
+    font-family: inherit;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 8px 6px;
+    font-size: 0.98rem;
+    box-shadow: var(--shadow-btn);
+    transition: transform 0.2s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s, box-shadow 0.2s;
+  }
+
+  button:hover {
+    background: linear-gradient(135deg, #6993d0 0%, var(--btn-blue-hover) 100%);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 18px rgba(82, 125, 189, 0.38);
+  }
+
+  button:active {
+    transform: translateY(0) scale(0.97);
+  }
+
+  /* PAGE 1: Welcome Envelope */
+  .envelope {
+    font-size: clamp(5rem, 15vh, 9rem);
+    margin: 6px auto 10px;
+    display: inline-block;
+    cursor: pointer;
+    animation: gentleBob 3.2s ease-in-out infinite;
+    filter: drop-shadow(0 12px 18px rgba(98, 139, 200, 0.28));
+    transition: transform 0.3s ease;
+    user-select: none;
+  }
+
+  .envelope:hover {
+    animation-play-state: paused;
+    transform: scale(1.08) rotate(-5deg);
+  }
+
+  @keyframes gentleBob {
+    0%, 100% { transform: translateY(0) rotate(-2deg); }
+    50% { transform: translateY(-12px) rotate(2deg); }
+  }
+
+  /* PAGE 2: Ruled Cream Stationery Letter */
+  .letter-wrap {
+    background: var(--paper-cream);
+    border: 1.5px solid #e7dec8;
+    border-radius: 16px;
+    padding: clamp(14px, 2.5vh, 24px) clamp(16px, 3vw, 28px);
+    margin: 10px auto 14px;
+    max-width: 780px;
+    box-shadow: inset 0 0 18px rgba(215, 198, 165, 0.18);
+    background-image: repeating-linear-gradient(
+      to bottom,
+      transparent,
+      transparent 30px,
+      rgba(169, 199, 239, 0.25) 30px,
+      rgba(169, 199, 239, 0.25) 31px
+    );
+  }
+
+  .letter {
+    text-align: left;
+    margin: auto;
+  }
+
+  .letter p {
+    font-size: clamp(0.88rem, 1.9vh, 1.12rem);
+    line-height: 31px;
+    margin: 0 0 8px 0;
+  }
+
+  .letter p:first-child {
+    font-family: 'Playfair Display', serif;
+    font-style: italic;
+    font-weight: 700;
+    color: var(--accent-blue-dark);
+    font-size: clamp(1.02rem, 2.1vh, 1.24rem);
+  }
+
+  .sign {
+    font-family: 'Pacifico', cursive;
+    color: var(--accent-blue);
+    font-size: clamp(1.5rem, 3vh, 2rem);
+    text-align: right;
+    margin-top: 10px;
+    line-height: 1.25;
+  }
+
+  /* PAGE 3: Question */
+  .choices {
+    margin-top: 18px;
+    min-height: 76px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    position: relative;
+  }
+
+  #yesBtn {
+    transition: transform 0.25s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.2s, box-shadow 0.2s;
+    z-index: 2;
+  }
+
+  #noBtn {
+    background: #aab8ce;
+    box-shadow: 0 4px 10px rgba(130, 148, 175, 0.3);
+    transition: transform 0.22s ease, background 0.2s;
+    position: relative;
+    z-index: 1;
+  }
+
+  #noBtn:hover { background: #96a6c0; }
+
+  #answer {
+    min-height: 28px;
+    font-weight: 600;
+    color: var(--accent-blue-dark);
+    margin-top: 10px;
+  }
+
+  /* PAGE 4: Calendar */
+  .calendar {
+    max-width: 510px;
+    margin: 12px auto;
+    background: #f0f6ff;
+    padding: clamp(12px, 2.2vh, 18px);
+    border-radius: 18px;
+    border: 2px solid #d2e3fb;
+    box-shadow: inset 0 2px 6px rgba(98, 139, 200, 0.08);
+  }
+
+  .month {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    font-size: clamp(1.15rem, 2.5vh, 1.45rem);
+    letter-spacing: 1px;
+    color: var(--accent-blue-dark);
+    margin-bottom: 10px;
+  }
+
+  .days {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 6px;
+  }
+
+  .days span {
+    background: #ffffff;
+    padding: clamp(5px, 1.2vh, 9px) 2px;
+    border-radius: 10px;
+    font-size: clamp(0.75rem, 1.55vh, 0.9rem);
+    font-weight: 500;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 1px 3px rgba(98, 139, 200, 0.08);
+  }
+
+  .days .empty {
+    background: transparent;
+    box-shadow: none;
+  }
+
+  .days .weekday {
+    background: #dceaff;
+    color: var(--accent-blue-dark);
+    font-weight: 700;
+    font-size: clamp(0.66rem, 1.3vh, 0.78rem);
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    box-shadow: none;
+  }
+
+  .days .special {
+    background: linear-gradient(135deg, #7ea7e0, var(--accent-blue));
+    color: #ffffff;
+    font-weight: 700;
+    box-shadow: 0 4px 12px rgba(98, 139, 200, 0.4);
+    animation: pulseGlow 2s ease-in-out infinite;
+  }
+
+  .days .special::after {
+    content: "💗";
+    position: absolute;
+    top: -6px;
+    right: -4px;
+    font-size: 0.7rem;
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 0 0 rgba(113, 155, 213, 0.55); }
+    50% { box-shadow: 0 0 0 6px rgba(113, 155, 213, 0); }
+  }
+
+  /* PAGE 5: Polaroid Memories */
+  .photo-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    max-width: 760px;
+    margin: 18px auto 14px;
+    padding: 6px 4px;
+  }
+
+  .polaroid {
+    background: #ffffff;
+    padding: 10px 10px 22px;
+    border-radius: 4px;
+    box-shadow: 0 8px 20px rgba(98, 139, 200, 0.22);
+    transform: rotate(-2.5deg);
+    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
+    position: relative;
+  }
+
+  .polaroid:nth-child(2) { transform: rotate(2.2deg); }
+  .polaroid:nth-child(3) { transform: rotate(-1.6deg); }
+
+  .polaroid:hover {
+    transform: rotate(0deg) translateY(-6px) scale(1.03);
+    box-shadow: 0 14px 28px rgba(98, 139, 200, 0.3);
+    z-index: 4;
+  }
+
+  /* Tape accent on each Polaroid */
+  .polaroid::before {
+    content: "";
+    position: absolute;
+    top: -9px;
+    left: 50%;
+    transform: translateX(-50%) rotate(2deg);
+    width: 46px;
+    height: 15px;
+    background: rgba(169, 199, 239, 0.55);
+    border-radius: 2px;
+    z-index: 2;
+  }
+
+  .polaroid-frame {
+    width: 100%;
+    height: clamp(100px, 22vh, 210px);
+    background: linear-gradient(135deg, #e7f0ff, #f6efff);
+    border-radius: 2px;
+    overflow: hidden;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .polaroid img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    position: relative;
+    z-index: 2;
+  }
+
+  .polaroid-img-rotated {
+    transform: rotate(-90deg) scale(1.45);
+    object-position: center;
+  }
+
+  .polaroid-fallback {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-blue);
+    font-size: 0.78rem;
+    font-weight: 500;
+    padding: 8px;
+    z-index: 1;
+  }
+
+  .polaroid-fallback span {
+    font-size: 1.9rem;
+    margin-bottom: 4px;
+  }
+
+  .polaroid small {
+    display: block;
+    margin-top: 10px;
+    font-family: 'Pacifico', cursive;
+    color: var(--accent-blue);
+    font-size: clamp(0.85rem, 1.9vh, 1.05rem);
+  }
+
+  /* PAGE 6: Spinning Vinyl Record & Audio */
+  .record-wrap {
+    margin: 12px auto 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .vinyl {
+    width: clamp(120px, 22vh, 175px);
+    height: clamp(120px, 22vh, 175px);
+    border-radius: 50%;
+    background:
+      radial-gradient(circle at center, #7da6df 0 18%, #26344a 18.5% 21%, #1b2434 21.5% 32%, #2c3c54 32.5% 33.5%, #192130 34% 48%, #28364d 48.5% 49.5%, #151c29 50% 100%);
+    box-shadow: 0 10px 26px rgba(52, 75, 112, 0.32), inset 0 0 0 3px rgba(169, 199, 239, 0.25);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    animation: spinVinyl 6s linear infinite;
+    animation-play-state: paused;
+  }
+
+  .vinyl.playing {
+    animation-play-state: running;
+  }
+
+  .vinyl::before {
+    content: "";
+    position: absolute;
+    inset: 8px;
+    border-radius: 50%;
+    border: 1.5px solid rgba(255, 255, 255, 0.08);
+  }
+
+  .vinyl-center {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #fffdf9, #dceaff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.45rem;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  }
+
+  @keyframes spinVinyl {
+    from { transform: rotate(0deg); }
+    to { transform: rotate(360deg); }
+  }
+
+  .audio-wrap {
+    max-width: 440px;
+    margin: 14px auto;
+    padding: 10px 14px;
+    background: #eef4ff;
+    border: 2px solid #c5daf8;
+    border-radius: var(--radius-pill);
+    box-shadow: 0 6px 14px rgba(98, 139, 200, 0.14);
+  }
+
+  audio {
+    width: 100%;
+    height: 36px;
+    display: block;
+    accent-color: var(--accent-blue);
+  }
+
+  /* PAGE 7: Interactive Gifts */
+  .gifts {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 18px auto 12px;
+    max-width: 640px;
+  }
+
+  .gift {
+    background: #edf4ff;
+    border: 2px dashed #a3bee7;
+    border-radius: 18px;
+    padding: 18px 8px;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.28s cubic-bezier(0.34, 1.56, 0.64, 1), background 0.25s, border-color 0.25s, box-shadow 0.25s;
+    user-select: none;
+  }
+
+  .gift:hover {
+    transform: translateY(-4px) scale(1.03);
+    background: #e3eeff;
+    border-color: var(--accent-blue);
+    box-shadow: 0 8px 18px rgba(98, 139, 200, 0.2);
+  }
+
+  .gift.opened {
+    background: #fff9f2;
+    border: 2px solid #f0c2d4;
+    box-shadow: 0 8px 20px rgba(255, 158, 194, 0.28);
+    animation: flipOpen 0.42s cubic-bezier(0.34, 1.56, 0.64, 1);
+  }
+
+  .gift.opened::after {
+    content: "✓ Opened";
+    position: absolute;
+    top: -10px;
+    right: -6px;
+    background: var(--accent-blue);
+    color: #fff;
+    font-size: 0.64rem;
+    font-weight: 600;
+    padding: 2px 8px;
+    border-radius: var(--radius-pill);
+    box-shadow: 0 2px 6px rgba(98, 139, 200, 0.3);
+  }
+
+  @keyframes flipOpen {
+    0% { transform: scale(0.92) rotateY(90deg); }
+    100% { transform: scale(1) rotateY(0deg); }
+  }
+
+  .gift span {
+    display: block;
+    font-size: clamp(2.1rem, 4.5vh, 3rem);
+    margin-bottom: 6px;
+  }
+
+  .gift p {
+    font-size: clamp(0.75rem, 1.5vh, 0.88rem);
+    font-weight: 600;
+    margin: 0;
+  }
+
+  #giftMessage {
+    min-height: 48px;
+    max-width: 560px;
+    margin: 12px auto;
+    padding: 10px 18px;
+    border-radius: 16px;
+    background: #f4f8ff;
+    border: 1.5px solid #d5e5fb;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--accent-blue-dark);
+    font-weight: 500;
+  }
+
+  /* PAGE 8: Ornate Certificate */
+  .certificate {
+    border: 8px double #a8c4e8;
+    background: #fffefa;
+    padding: clamp(18px, 3.4vh, 34px) clamp(18px, 4vw, 40px);
+    position: relative;
+  }
+
+  .certificate::after {
+    content: "";
+    position: absolute;
+    inset: 10px;
+    border: 1px solid rgba(168, 196, 232, 0.45);
+    border-radius: 14px;
+    pointer-events: none;
+  }
+
+  .certificate h2 {
+    font-family: 'Pacifico', cursive;
+    font-size: clamp(1.7rem, 4vh, 2.7rem);
+  }
+
+  .cert-seal {
+    display: inline-flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffe69a, var(--gold-seal) 68%, var(--gold-seal-dark));
+    color: #5a400a;
+    font-size: 0.58rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+    line-height: 1.2;
+    border: 3px dashed #fff7d6;
+    box-shadow: 0 6px 14px rgba(185, 140, 44, 0.32);
+    margin: 6px auto 2px;
+    transform: rotate(-8deg);
+  }
+
+  .cert-seal span {
+    font-size: 1.1rem;
+    margin-bottom: 1px;
+  }
+
+  /* PAGE 9: Falling Emojis & Mini Heart Burst */
+  .firework {
+    position: fixed;
+    top: -50px;
+    pointer-events: none;
+    animation: fall linear forwards;
+    z-index: 20;
+    user-select: none;
+  }
+
+  @keyframes fall {
+    0% { transform: translateY(-10vh) rotate(0deg); opacity: 1; }
+    100% { transform: translateY(115vh) rotate(720deg); opacity: 0; }
+  }
+
+  .burst-particle {
+    position: fixed;
+    pointer-events: none;
+    font-size: 1.35rem;
+    z-index: 25;
+    animation: burstOut 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  }
+
+  @keyframes burstOut {
+    0% {
+      transform: translate(-50%, -50%) scale(0.5);
+      opacity: 1;
+    }
+    100% {
+      transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.2) rotate(var(--rot));
+      opacity: 0;
+    }
+  }
+
+  /* Bottom Floating Glassmorphism Navigation Bar */
+  nav {
+    position: fixed;
+    bottom: 12px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: rgba(255, 255, 255, 0.86);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 6px 12px;
+    border-radius: var(--radius-pill);
+    border: 1.5px solid rgba(169, 199, 239, 0.65);
+    box-shadow: 0 8px 22px rgba(98, 139, 200, 0.22);
+    z-index: 15;
+  }
+
+  nav button {
+    margin: 0;
+    padding: 0;
+    width: 30px;
+    height: 30px;
+    font-size: 0.78rem;
+    background: #eef4ff;
+    color: var(--accent-blue-dark);
+    box-shadow: none;
+  }
+
+  nav button:hover {
+    background: #dceaff;
+    transform: translateY(-1px);
+    box-shadow: none;
+  }
+
+  nav button.active {
+    background: linear-gradient(135deg, #7da6df, var(--accent-blue));
+    color: #ffffff;
+    transform: scale(1.14);
+    box-shadow: 0 4px 10px rgba(98, 139, 200, 0.4);
+  }
+
+  @media (max-width: 650px) {
+    .page { padding: 14px 9px 68px; }
+    .paper { padding: 18px 14px 16px; max-height: calc(100svh - 86px); border-radius: 20px; }
+    .letter-wrap { padding: 12px 12px; }
+    .letter p { font-size: clamp(0.82rem, 1.75vh, 0.96rem); line-height: 27px; }
+    .photo-row { gap: 8px; margin: 12px auto; }
+    .polaroid { padding: 6px 6px 16px; }
+    .polaroid-frame { height: clamp(78px, 16vh, 130px); }
+    .polaroid small { font-size: clamp(0.72rem, 1.9vh, 0.95rem); margin-top: 6px; }
+    .gifts { gap: 8px; }
+    .gift { padding: 12px 4px; }
+    .gift span { font-size: 2rem; }
+    .gift p { font-size: 0.7rem; }
+    .days { gap: 3px; }
+    .days span { padding: 5px 1px; font-size: 0.72rem; }
+    .cert-seal { width: 68px; height: 68px; font-size: 0.52rem; }
+    nav { bottom: 8px; gap: 4px; padding: 5px 9px; }
+    nav button { width: 25px; height: 25px; font-size: 0.7rem; }
+  }
+
+  @media (max-height: 660px) {
+    .paper { padding: 14px 18px; }
+    .letter p { font-size: 0.86rem; line-height: 24px; margin-bottom: 4px; }
+    .polaroid-frame { height: 86px; }
+    .vinyl { width: 105px; height: 105px; }
+    .gift { padding: 8px 4px; }
+  }
 </style>
 </head>
 
 <body>
 
+<!-- Ambient floating background hearts/sparkles -->
+<div class="bg-ambient" id="bgAmbient" aria-hidden="true"></div>
+
+<!-- Canvas for Page 9 fireworks -->
+<canvas id="fxCanvas" aria-hidden="true"></canvas>
+
 <!-- PAGE 1 -->
 <section class="page active" id="page1">
- <div class="paper">
-  <div class="sticker">💌 🧸 🎀</div>
-  <div class="envelope">💌</div>
-  <h1>For My Jaanuuu</h1>
-  <p>A little surprise made with lots of love ❤️</p>
-  <p>For someone who makes my world more beautiful.</p>
-  <button onclick="goTo(2)">Open your surprise 💗</button>
- </div>
+  <div class="paper">
+    <div class="sticker">💌 🧸 🎀</div>
+    <div class="envelope" onclick="goTo(2)">💌</div>
+    <h1>For My Jaanuuu</h1>
+    <p>A little surprise made with lots of love ❤️</p>
+    <p>For someone who makes my world more beautiful.</p>
+    <button onclick="goTo(2)">Open your surprise 💗</button>
+  </div>
 </section>
 
 <!-- PAGE 2 -->
 <section class="page" id="page2">
- <div class="paper">
-  <div class="sticker">🌷 💗 🧸</div>
-  <h2>A Letter For You</h2>
-  <div class="letter">
-   <p>Dear Chahat,</p>
-   <p>As this new year begins, I just want to tell you how special you are to me. Every little moment, every conversation and every smile has a place in my heart.</p>
-   <p>Thank you for being a beautiful part of my life. I hope this year brings you endless happiness, success, laughter and everything your heart wishes for.</p>
-   <p>May we make more memories, share more laughs and stand beside each other through every little adventure.</p>
-   <p>Here's to another year of happiness and countless beautiful moments together!</p>
-   <p class="sign">Yours, Aditya ❤️</p>
+  <div class="paper">
+    <div class="sticker">🌷 💗 🧸</div>
+    <h2>A Letter For You</h2>
+    <div class="letter-wrap">
+      <div class="letter">
+        <p>Dear Chahat,</p>
+        <p>As this new year begins, I just want to tell you how special you are to me. Every little moment, every conversation and every smile has a place in my heart.</p>
+        <p>Thank you for being a beautiful part of my life. I hope this year brings you endless happiness, success, laughter and everything your heart wishes for.</p>
+        <p>May we make more memories, share more laughs and stand beside each other through every little adventure.</p>
+        <p>Here's to another year of happiness and countless beautiful moments together!</p>
+        <p class="sign">Yours, Aditya ❤️</p>
+      </div>
+    </div>
+    <button onclick="goTo(3)">Next page →</button>
   </div>
-  <button onclick="goTo(3)">Next page →</button>
- </div>
 </section>
 
 <!-- PAGE 3 -->
 <section class="page" id="page3">
- <div class="paper">
-  <div class="sticker">🐱 💕 🐾</div>
-  <h2>One Little Question...</h2>
-  <p style="font-size:1.2rem">Will you spend another year making beautiful memories with me?</p>
-  <div class="choices">
-   <button onclick="yesAnswer()">YESSS! 💗</button>
-   <button id="noBtn" onclick="noAnswer()">NO 🙈</button>
+  <div class="paper">
+    <div class="sticker">🐱 💕 🐾</div>
+    <h2>One Little Question...</h2>
+    <p style="font-size:clamp(1rem, 2.2vh, 1.22rem)">Will you spend another year making beautiful memories with me?</p>
+    <div class="choices">
+      <button id="yesBtn" onclick="yesAnswer(event)">YESSS! 💗</button>
+      <button id="noBtn" onmouseenter="dodgeNo()" onclick="noAnswer()">NO 🙈</button>
+    </div>
+    <p id="answer"></p>
+    <button onclick="goTo(4)">Next page →</button>
   </div>
-  <p id="answer"></p>
- </div>
 </section>
 
 <!-- PAGE 4 -->
 <section class="page" id="page4">
- <div class="paper">
-  <div class="sticker">📅 ✨ 💙</div>
-  <h2>A Fresh Chapter Begins</h2>
-  <p>May every day of this year bring you a reason to smile.</p>
-  <div class="calendar">
-   <div class="month">JANUARY 2027</div>
-   <div class="days">
-    <span>Sun</span><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span><span>Sat</span>
-    <span></span><span></span><span></span><span></span><span></span><span>1</span><span>2</span>
-    <span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
-    <span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span>
-    <span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span>
-    <span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
-    <span>31</span>
-   </div>
+  <div class="paper">
+    <div class="sticker">📅 ✨ 💙</div>
+    <h2>A Fresh Chapter Begins</h2>
+    <p>May every day of this year bring you a reason to smile.</p>
+    <div class="calendar">
+      <div class="month">JANUARY 2027</div>
+      <div class="days">
+        <span class="weekday">Sun</span><span class="weekday">Mon</span><span class="weekday">Tue</span><span class="weekday">Wed</span><span class="weekday">Thu</span><span class="weekday">Fri</span><span class="weekday">Sat</span>
+        <span class="empty"></span><span class="empty"></span><span class="empty"></span><span class="empty"></span><span class="empty"></span><span class="special">1</span><span>2</span>
+        <span>3</span><span>4</span><span>5</span><span>6</span><span>7</span><span>8</span><span>9</span>
+        <span>10</span><span>11</span><span>12</span><span>13</span><span>14</span><span>15</span><span>16</span>
+        <span>17</span><span>18</span><span>19</span><span>20</span><span>21</span><span>22</span><span>23</span>
+        <span>24</span><span>25</span><span>26</span><span>27</span><span>28</span><span>29</span><span>30</span>
+        <span>31</span>
+      </div>
+    </div>
+    <p>365 new chances to smile! 🌸</p>
+    <button onclick="goTo(5)">Continue →</button>
   </div>
-  <p>365 new chances to smile! 🌸</p>
-  <button onclick="goTo(5)">Continue →</button>
- </div>
 </section>
 
-<!-- PAGE 5: GIFTS -->
+<!-- PAGE 5: OUR MEMORIES -->
 <section class="page" id="page5">
- <div class="paper">
-  <div class="sticker">🎁 🎀 💝</div>
-  <h2>Little Gifts For You</h2>
-  <p>Tap each gift to open it!</p>
-  <div class="gifts">
-   <div class="gift" onclick="openGift(1)">
-    <span>🎁</span><p>A little surprise</p>
-   </div>
-   <div class="gift" onclick="openGift(2)">
-    <span>💐</span><p>Flowers for you</p>
-   </div>
-   <div class="gift" onclick="openGift(3)">
-    <span>💌</span><p>A secret note</p>
-   </div>
+  <div class="paper">
+    <div class="sticker">📸 💗 🌷</div>
+    <h2>Our Memories</h2>
+    <p>Little moments that deserve to be remembered forever.</p>
+    <div class="photo-row">
+      <div class="polaroid">
+        <div class="polaroid-frame">
+          <div class="polaroid-fallback"><span>💗</span>photo1.jpeg</div>
+          <img src="photo1.jpeg" alt="Our first memory" onerror="this.style.display='none'">
+        </div>
+        <small>Our first meet 💗</small>
+      </div>
+      <div class="polaroid">
+        <div class="polaroid-frame">
+          <div class="polaroid-fallback"><span>🧸</span>photo2.jpg</div>
+          <img class="polaroid-img-rotated" src="photo2.jpg" alt="A special memory" onerror="this.style.display='none'">
+        </div>
+        <small>Just us 🧸</small>
+      </div>
+      <div class="polaroid">
+        <div class="polaroid-frame">
+          <div class="polaroid-fallback"><span>🌷</span>photo3.jpg</div>
+          <img src="photo3.jpg" alt="Another memory" onerror="this.style.display='none'">
+        </div>
+        <small>My little world 🌷</small>
+      </div>
+    </div>
+    <p>Some moments become memories. Some people become special. ❤️</p>
+    <button onclick="goTo(6)">Next page →</button>
   </div>
-  <p id="giftMessage"></p>
-  <button onclick="goTo(6)">Next page →</button>
- </div>
 </section>
 
-<!-- PAGE 6: CERTIFICATE -->
+<!-- PAGE 6: SONG -->
 <section class="page" id="page6">
- <div class="paper certificate">
-  <div class="sticker">🏆 💙 ✨</div>
-  <h2>Certificate of Appreciation</h2>
-  <p>This certificate is proudly presented to</p>
-  <h1 style="font-size:clamp(2rem,5vh,3.5rem)">Chahat</h1>
-  <p>For being an incredibly special person and making 2026 brighter with her presence.</p>
-  <p><b>Title:</b> Best Partner of 2026 💗</p>
-  <p>Presented with lots of happiness and affection.</p>
-  <div class="sign">Aditya</div>
-  <button onclick="goTo(7)">One last surprise →</button>
- </div>
+  <div class="paper">
+    <div class="sticker">🎧 🎶 💙</div>
+    <h2>A Song For You</h2>
+    <div class="record-wrap">
+      <div class="vinyl" id="vinylDisc">
+        <div class="vinyl-center">🎵</div>
+      </div>
+    </div>
+    <p>Every song feels a little more special when it reminds me of you.</p>
+    <div class="audio-wrap">
+      <audio id="song" controls>
+        <source src="song.mp3" type="audio/mpeg">
+        Your browser does not support audio.
+      </audio>
+    </div>
+    <p>Listen and think of our little moments. 💗</p>
+    <button onclick="goTo(7)">Next page →</button>
+  </div>
 </section>
 
-<!-- PAGE 7: FINALE -->
+<!-- PAGE 7: GIFTS -->
 <section class="page" id="page7">
- <div class="paper">
-  <div class="sticker">🎆 🎉 💖</div>
-  <h1>Happy New Year!</h1>
-  <h2>2027</h2>
-  <p>May your year be as wonderful as your smile.</p>
-  <p>Keep shining, keep smiling and keep being you!</p>
-  <div style="font-size:3rem;margin:15px">🎇 💗 🎇</div>
-  <button onclick="startFireworks()">Make it rain happiness! 🎉</button>
-  <p id="finalMessage"></p>
- </div>
+  <div class="paper">
+    <div class="sticker">🎁 🎀 💝</div>
+    <h2>Little Gifts For You</h2>
+    <p>Tap each gift to open it!</p>
+    <div class="gifts">
+      <div class="gift" id="gift1" onclick="openGift(1)">
+        <span id="giftEmoji1">🎁</span><p>A little surprise</p>
+      </div>
+      <div class="gift" id="gift2" onclick="openGift(2)">
+        <span id="giftEmoji2">💐</span><p>Flowers for you</p>
+      </div>
+      <div class="gift" id="gift3" onclick="openGift(3)">
+        <span id="giftEmoji3">💌</span><p>A secret note</p>
+      </div>
+    </div>
+    <p id="giftMessage"></p>
+    <button onclick="goTo(8)">Next page →</button>
+  </div>
 </section>
 
-<nav>
- <button onclick="goTo(1)">1</button>
- <button onclick="goTo(2)">2</button>
- <button onclick="goTo(3)">3</button>
- <button onclick="goTo(4)">4</button>
- <button onclick="goTo(5)">5</button>
- <button onclick="goTo(6)">6</button>
- <button onclick="goTo(7)">7</button>
+<!-- PAGE 8: CERTIFICATE -->
+<section class="page" id="page8">
+  <div class="paper certificate">
+    <div class="sticker">🏆 💙 ✨</div>
+    <h2>Certificate of Appreciation</h2>
+    <p>This certificate is proudly presented to</p>
+    <h1 style="font-size:clamp(2rem,5vh,3.5rem); margin:4px 0 6px;">Chahat</h1>
+    <p>For being an incredibly special person and making 2026 brighter with her presence.</p>
+    <p><b>Title:</b> Best Partner of 2026 💗</p>
+    <p>Presented with lots of happiness and affection.</p>
+    <div class="cert-seal"><span>★</span>Official<br>2026</div>
+    <div class="sign" style="margin-top:4px;">Aditya</div>
+    <button onclick="goTo(9)">One last surprise →</button>
+  </div>
+</section>
+
+<!-- PAGE 9: FINALE -->
+<section class="page" id="page9">
+  <div class="paper">
+    <div class="sticker">🎆 🎉 💖</div>
+    <h1>Happy New Year!</h1>
+    <h2>2027</h2>
+    <p>May your year be as wonderful as your smile.</p>
+    <p>Keep shining, keep smiling and keep being you!</p>
+    <div style="font-size:clamp(2.2rem,5vh,3rem); margin:12px">🎇 💗 🎇</div>
+    <button onclick="startFireworks()">Make it rain happiness! 🎉</button>
+    <p id="finalMessage" style="font-weight:600; color:var(--accent-blue-dark); min-height:24px;"></p>
+  </div>
+</section>
+
+<nav aria-label="Page navigation">
+  <button onclick="goTo(1)" class="active">1</button>
+  <button onclick="goTo(2)">2</button>
+  <button onclick="goTo(3)">3</button>
+  <button onclick="goTo(4)">4</button>
+  <button onclick="goTo(5)">5</button>
+  <button onclick="goTo(6)">6</button>
+  <button onclick="goTo(7)">7</button>
+  <button onclick="goTo(8)">8</button>
+  <button onclick="goTo(9)">9</button>
 </nav>
 
 <script>
-let currentPage=1;
-let fallingTimer=null;
+  const TOTAL_PAGES = 9;
+  let currentPage = 1;
+  let fallingTimer = null;
 
-function goTo(number){
- document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
- document.getElementById('page'+number).classList.add('active');
- currentPage=number;
- if(number!==7) stopFireworks();
-}
-
-function yesAnswer(){
- document.getElementById('answer').innerHTML=
- "YAYYYYY! Here's to another beautiful year together! 💗🥹";
-}
-
-function noAnswer(){
- const btn=document.getElementById('noBtn');
- btn.innerText="Are you sure? 🥺";
- document.getElementById('answer').innerText="Think againnn! 🙈💗";
-}
-
-function openGift(number){
- const messages=[
-  "You deserve all the happiness in the world! ✨",
-  "Sending you a thousand virtual flowers! 💐",
-  "My little secret: you make ordinary days special! 💌"
- ];
- document.getElementById('giftMessage').innerText=messages[number-1];
-}
-
-function startFireworks(){
- stopFireworks();
- document.getElementById('finalMessage').innerText=
- "A whole sky full of happiness for you! 💖";
- const emojis=["💖","💕","💗","✨","🎉","🎊","🌸","🦋","⭐","🎀"];
- let count=0;
- fallingTimer=setInterval(()=>{
-  for(let i=0;i<5;i++){
-   const item=document.createElement('div');
-   item.className='firework';
-   item.innerText=emojis[Math.floor(Math.random()*emojis.length)];
-   item.style.left=Math.random()*100+'vw';
-   item.style.animationDuration=(7+Math.random()*3)+'s';
-   item.style.fontSize=(1.5+Math.random()*2)+'rem';
-   document.body.appendChild(item);
-   setTimeout(()=>item.remove(),11000);
+  /* --- Ambient Floating Background --- */
+  function initAmbientBackground() {
+    const container = document.getElementById('bgAmbient');
+    const symbols = ['💗', '✨', '💙', '🌸', '💕', '⭐'];
+    for (let i = 0; i < 16; i++) {
+      const el = document.createElement('span');
+      el.className = 'bg-float';
+      el.textContent = symbols[i % symbols.length];
+      el.style.left = Math.random() * 100 + 'vw';
+      el.style.fontSize = (0.9 + Math.random() * 1.1) + 'rem';
+      el.style.animationDuration = (14 + Math.random() * 14) + 's';
+      el.style.animationDelay = (-Math.random() * 20) + 's';
+      container.appendChild(el);
+    }
   }
-  count++;
-  if(count>=18)stopFireworks();
- },500);
-}
 
-function stopFireworks(){
- if(fallingTimer){
-  clearInterval(fallingTimer);
-  fallingTimer=null;
- }
-}
+  /* --- Page Navigation --- */
+  function goTo(number) {
+    if (number < 1 || number > TOTAL_PAGES) return;
+    document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
+    document.getElementById('page' + number).classList.add('active');
+    document.querySelectorAll('nav button').forEach((btn, idx) => {
+      btn.classList.toggle('active', idx + 1 === number);
+    });
+    currentPage = number;
+    if (number !== 9) stopFireworks();
+  }
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'ArrowRight') goTo(currentPage + 1);
+    if (e.key === 'ArrowLeft') goTo(currentPage - 1);
+  });
+
+  /* --- Page 3: Playful Question --- */
+  let yesScale = 1;
+
+  function dodgeNo() {
+    const btn = document.getElementById('noBtn');
+    const maxOffsetX = window.innerWidth < 500 ? 55 : 100;
+    const maxOffsetY = 34;
+    const rx = (Math.random() * 2 - 1) * maxOffsetX;
+    const ry = (Math.random() * 2 - 1) * maxOffsetY;
+    btn.style.transform = `translate(${rx}px, ${ry}px)`;
+  }
+
+  function noAnswer() {
+    const btn = document.getElementById('noBtn');
+    btn.textContent = "Are you sure? 🥺";
+    document.getElementById('answer').textContent = "Think againnn! 🙈💗";
+    yesScale = Math.min(yesScale + 0.12, 1.5);
+    document.getElementById('yesBtn').style.transform = `scale(${yesScale})`;
+    dodgeNo();
+  }
+
+  function yesAnswer(event) {
+    document.getElementById('answer').innerHTML =
+      "YAYYYYY! Here's to another beautiful year together! 💗🥹";
+    document.getElementById('noBtn').style.display = 'none';
+    document.getElementById('yesBtn').style.transform = 'scale(1.12)';
+
+    const rect = event.currentTarget.getBoundingClientRect();
+    const cx = rect.left + rect.width / 2;
+    const cy = rect.top + rect.height / 2;
+    const emojis = ['💗', '💖', '✨', '💕', '🌸', '🎉'];
+
+    for (let i = 0; i < 18; i++) {
+      const p = document.createElement('span');
+      p.className = 'burst-particle';
+      p.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      const angle = (Math.PI * 2 * i) / 18 + (Math.random() - 0.5) * 0.3;
+      const dist = 60 + Math.random() * 80;
+      p.style.left = cx + 'px';
+      p.style.top = cy + 'px';
+      p.style.setProperty('--dx', Math.cos(angle) * dist + 'px');
+      p.style.setProperty('--dy', Math.sin(angle) * dist + 'px');
+      p.style.setProperty('--rot', (Math.random() * 360 - 180) + 'deg');
+      document.body.appendChild(p);
+      setTimeout(() => p.remove(), 950);
+    }
+  }
+
+  /* --- Page 6: Vinyl Spin Sync --- */
+  function initAudioVinyl() {
+    const audio = document.getElementById('song');
+    const vinyl = document.getElementById('vinylDisc');
+    if (!audio || !vinyl) return;
+    audio.addEventListener('play', () => vinyl.classList.add('playing'));
+    audio.addEventListener('pause', () => vinyl.classList.remove('playing'));
+    audio.addEventListener('ended', () => vinyl.classList.remove('playing'));
+  }
+
+  /* --- Page 7: Gifts --- */
+  const giftMessages = [
+    "You deserve all the happiness in the world! ✨",
+    "Sending you a thousand virtual flowers! 💐",
+    "My little secret: you make ordinary days special! 💌"
+  ];
+  const openedEmojis = ['🎊', '🌷', '💖'];
+
+  function openGift(number) {
+    const card = document.getElementById('gift' + number);
+    const emojiEl = document.getElementById('giftEmoji' + number);
+    card.classList.add('opened');
+    emojiEl.textContent = openedEmojis[number - 1];
+    document.getElementById('giftMessage').textContent = giftMessages[number - 1];
+  }
+
+  /* --- Page 9: Canvas Fireworks & Falling Emoji Shower --- */
+  const canvas = document.getElementById('fxCanvas');
+  const ctx = canvas.getContext('2d');
+  let particles = [];
+  let animFrameId = null;
+  let fireworkBurstTimer = null;
+
+  function resizeCanvas() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+  }
+  window.addEventListener('resize', resizeCanvas);
+  resizeCanvas();
+
+  function spawnCanvasBurst() {
+    const x = canvas.width * (0.15 + Math.random() * 0.7);
+    const y = canvas.height * (0.12 + Math.random() * 0.45);
+    const colors = ['#719bd5', '#ff9ec2', '#ffd166', '#9ad0ff', '#f4a9ff', '#ffffff'];
+    for (let i = 0; i < 28; i++) {
+      const angle = (Math.PI * 2 * i) / 28;
+      const speed = 1.6 + Math.random() * 3.2;
+      particles.push({
+        x,
+        y,
+        vx: Math.cos(angle) * speed,
+        vy: Math.sin(angle) * speed,
+        alpha: 1,
+        radius: 2.2 + Math.random() * 2.8,
+        color: colors[Math.floor(Math.random() * colors.length)]
+      });
+    }
+  }
+
+  function animateCanvas() {
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    for (let i = particles.length - 1; i >= 0; i--) {
+      const p = particles[i];
+      p.x += p.vx;
+      p.y += p.vy;
+      p.vy += 0.04;
+      p.alpha -= 0.015;
+      if (p.alpha <= 0) {
+        particles.splice(i, 1);
+        continue;
+      }
+      ctx.globalAlpha = p.alpha;
+      ctx.fillStyle = p.color;
+      ctx.beginPath();
+      ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+      ctx.fill();
+    }
+    ctx.globalAlpha = 1;
+    if (particles.length > 0 || fireworkBurstTimer) {
+      animFrameId = requestAnimationFrame(animateCanvas);
+    } else {
+      animFrameId = null;
+    }
+  }
+
+  function startFireworks() {
+    stopFireworks();
+    document.getElementById('finalMessage').textContent =
+      "A whole sky full of happiness for you! 💖";
+
+    const emojis = ["💖", "💕", "💗", "✨", "🎉", "🎊", "🌸", "🦋", "⭐", "🎀"];
+    let count = 0;
+
+    spawnCanvasBurst();
+    spawnCanvasBurst();
+    if (!animFrameId) animateCanvas();
+
+    fireworkBurstTimer = setInterval(() => {
+      spawnCanvasBurst();
+    }, 900);
+
+    fallingTimer = setInterval(() => {
+      for (let i = 0; i < 5; i++) {
+        const item = document.createElement('div');
+        item.className = 'firework';
+        item.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+        item.style.left = Math.random() * 100 + 'vw';
+        item.style.animationDuration = (6.5 + Math.random() * 3.5) + 's';
+        item.style.fontSize = (1.4 + Math.random() * 1.9) + 'rem';
+        document.body.appendChild(item);
+        setTimeout(() => item.remove(), 11000);
+      }
+      count++;
+      if (count >= 18) stopFireworks();
+    }, 500);
+  }
+
+  function stopFireworks() {
+    if (fallingTimer) {
+      clearInterval(fallingTimer);
+      fallingTimer = null;
+    }
+    if (fireworkBurstTimer) {
+      clearInterval(fireworkBurstTimer);
+      fireworkBurstTimer = null;
+    }
+  }
+
+  window.onload = function () {
+    initAmbientBackground();
+    initAudioVinyl();
+  };
 </script>
 
 </body>
