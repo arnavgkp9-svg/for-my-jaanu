@@ -82,7 +82,7 @@
     }
   }
 
-  /* Canvas for Page 9 fireworks */
+  /* Canvas for Page 7 fireworks */
   #fxCanvas {
     position: fixed;
     inset: 0;
@@ -398,172 +398,7 @@
     50% { box-shadow: 0 0 0 6px rgba(113, 155, 213, 0); }
   }
 
-  /* PAGE 5: Polaroid Memories */
-  .photo-row {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    gap: 18px;
-    max-width: 760px;
-    margin: 18px auto 14px;
-    padding: 6px 4px;
-  }
-
-  .polaroid {
-    background: #ffffff;
-    padding: 10px 10px 22px;
-    border-radius: 4px;
-    box-shadow: 0 8px 20px rgba(98, 139, 200, 0.22);
-    transform: rotate(-2.5deg);
-    transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.3s ease;
-    position: relative;
-  }
-
-  .polaroid:nth-child(2) { transform: rotate(2.2deg); }
-  .polaroid:nth-child(3) { transform: rotate(-1.6deg); }
-
-  .polaroid:hover {
-    transform: rotate(0deg) translateY(-6px) scale(1.03);
-    box-shadow: 0 14px 28px rgba(98, 139, 200, 0.3);
-    z-index: 4;
-  }
-
-  /* Tape accent on each Polaroid */
-  .polaroid::before {
-    content: "";
-    position: absolute;
-    top: -9px;
-    left: 50%;
-    transform: translateX(-50%) rotate(2deg);
-    width: 46px;
-    height: 15px;
-    background: rgba(169, 199, 239, 0.55);
-    border-radius: 2px;
-    z-index: 2;
-  }
-
-  .polaroid-frame {
-    width: 100%;
-    height: clamp(100px, 22vh, 210px);
-    background: linear-gradient(135deg, #e7f0ff, #f6efff);
-    border-radius: 2px;
-    overflow: hidden;
-    position: relative;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .polaroid img {
-    width: 100%;
-    height: 100%;
-    object-fit: cover;
-    display: block;
-    position: relative;
-    z-index: 2;
-  }
-
-  .polaroid-img-rotated {
-    transform: rotate(-90deg) scale(1.45);
-    object-position: center;
-  }
-
-  .polaroid-fallback {
-    position: absolute;
-    inset: 0;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    color: var(--accent-blue);
-    font-size: 0.78rem;
-    font-weight: 500;
-    padding: 8px;
-    z-index: 1;
-  }
-
-  .polaroid-fallback span {
-    font-size: 1.9rem;
-    margin-bottom: 4px;
-  }
-
-  .polaroid small {
-    display: block;
-    margin-top: 10px;
-    font-family: 'Pacifico', cursive;
-    color: var(--accent-blue);
-    font-size: clamp(0.85rem, 1.9vh, 1.05rem);
-  }
-
-  /* PAGE 6: Spinning Vinyl Record & Audio */
-  .record-wrap {
-    margin: 12px auto 14px;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-  }
-
-  .vinyl {
-    width: clamp(120px, 22vh, 175px);
-    height: clamp(120px, 22vh, 175px);
-    border-radius: 50%;
-    background:
-      radial-gradient(circle at center, #7da6df 0 18%, #26344a 18.5% 21%, #1b2434 21.5% 32%, #2c3c54 32.5% 33.5%, #192130 34% 48%, #28364d 48.5% 49.5%, #151c29 50% 100%);
-    box-shadow: 0 10px 26px rgba(52, 75, 112, 0.32), inset 0 0 0 3px rgba(169, 199, 239, 0.25);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    position: relative;
-    animation: spinVinyl 6s linear infinite;
-    animation-play-state: paused;
-  }
-
-  .vinyl.playing {
-    animation-play-state: running;
-  }
-
-  .vinyl::before {
-    content: "";
-    position: absolute;
-    inset: 8px;
-    border-radius: 50%;
-    border: 1.5px solid rgba(255, 255, 255, 0.08);
-  }
-
-  .vinyl-center {
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background: linear-gradient(135deg, #fffdf9, #dceaff);
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    font-size: 1.45rem;
-    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-  }
-
-  @keyframes spinVinyl {
-    from { transform: rotate(0deg); }
-    to { transform: rotate(360deg); }
-  }
-
-  .audio-wrap {
-    max-width: 440px;
-    margin: 14px auto;
-    padding: 10px 14px;
-    background: #eef4ff;
-    border: 2px solid #c5daf8;
-    border-radius: var(--radius-pill);
-    box-shadow: 0 6px 14px rgba(98, 139, 200, 0.14);
-  }
-
-  audio {
-    width: 100%;
-    height: 36px;
-    display: block;
-    accent-color: var(--accent-blue);
-  }
-
-  /* PAGE 7: Interactive Gifts */
+  /* PAGE 5: Interactive Gifts */
   .gifts {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -643,7 +478,7 @@
     font-weight: 500;
   }
 
-  /* PAGE 8: Ornate Certificate */
+  /* PAGE 6: Ornate Certificate */
   .certificate {
     border: 8px double #a8c4e8;
     background: #fffefa;
@@ -691,7 +526,7 @@
     margin-bottom: 1px;
   }
 
-  /* PAGE 9: Falling Emojis & Mini Heart Burst */
+  /* PAGE 7: Falling Emojis & Mini Heart Burst */
   .firework {
     position: fixed;
     top: -50px;
@@ -773,10 +608,6 @@
     .paper { padding: 18px 14px 16px; max-height: calc(100svh - 86px); border-radius: 20px; }
     .letter-wrap { padding: 12px 12px; }
     .letter p { font-size: clamp(0.82rem, 1.75vh, 0.96rem); line-height: 27px; }
-    .photo-row { gap: 8px; margin: 12px auto; }
-    .polaroid { padding: 6px 6px 16px; }
-    .polaroid-frame { height: clamp(78px, 16vh, 130px); }
-    .polaroid small { font-size: clamp(0.72rem, 1.9vh, 0.95rem); margin-top: 6px; }
     .gifts { gap: 8px; }
     .gift { padding: 12px 4px; }
     .gift span { font-size: 2rem; }
@@ -791,8 +622,6 @@
   @media (max-height: 660px) {
     .paper { padding: 14px 18px; }
     .letter p { font-size: 0.86rem; line-height: 24px; margin-bottom: 4px; }
-    .polaroid-frame { height: 86px; }
-    .vinyl { width: 105px; height: 105px; }
     .gift { padding: 8px 4px; }
   }
 </style>
@@ -803,7 +632,7 @@
 <!-- Ambient floating background hearts/sparkles -->
 <div class="bg-ambient" id="bgAmbient" aria-hidden="true"></div>
 
-<!-- Canvas for Page 9 fireworks -->
+<!-- Canvas for Page 7 fireworks -->
 <canvas id="fxCanvas" aria-hidden="true"></canvas>
 
 <!-- PAGE 1 -->
@@ -875,64 +704,8 @@
   </div>
 </section>
 
-<!-- PAGE 5: OUR MEMORIES -->
+<!-- PAGE 5: GIFTS -->
 <section class="page" id="page5">
-  <div class="paper">
-    <div class="sticker">📸 💗 🌷</div>
-    <h2>Our Memories</h2>
-    <p>Little moments that deserve to be remembered forever.</p>
-    <div class="photo-row">
-      <div class="polaroid">
-        <div class="polaroid-frame">
-          <div class="polaroid-fallback"><span>💗</span>photo1.jpeg</div>
-          <img src="photo1.jpeg" alt="Our first memory" onerror="this.style.display='none'">
-        </div>
-        <small>Our first meet 💗</small>
-      </div>
-      <div class="polaroid">
-        <div class="polaroid-frame">
-          <div class="polaroid-fallback"><span>🧸</span>photo2.jpg</div>
-          <img class="polaroid-img-rotated" src="photo2.jpg" alt="A special memory" onerror="this.style.display='none'">
-        </div>
-        <small>Just us 🧸</small>
-      </div>
-      <div class="polaroid">
-        <div class="polaroid-frame">
-          <div class="polaroid-fallback"><span>🌷</span>photo3.jpg</div>
-          <img src="photo3.jpg" alt="Another memory" onerror="this.style.display='none'">
-        </div>
-        <small>My little world 🌷</small>
-      </div>
-    </div>
-    <p>Some moments become memories. Some people become special. ❤️</p>
-    <button onclick="goTo(6)">Next page →</button>
-  </div>
-</section>
-
-<!-- PAGE 6: SONG -->
-<section class="page" id="page6">
-  <div class="paper">
-    <div class="sticker">🎧 🎶 💙</div>
-    <h2>A Song For You</h2>
-    <div class="record-wrap">
-      <div class="vinyl" id="vinylDisc">
-        <div class="vinyl-center">🎵</div>
-      </div>
-    </div>
-    <p>Every song feels a little more special when it reminds me of you.</p>
-    <div class="audio-wrap">
-      <audio id="song" controls>
-        <source src="song.mp3" type="audio/mpeg">
-        Your browser does not support audio.
-      </audio>
-    </div>
-    <p>Listen and think of our little moments. 💗</p>
-    <button onclick="goTo(7)">Next page →</button>
-  </div>
-</section>
-
-<!-- PAGE 7: GIFTS -->
-<section class="page" id="page7">
   <div class="paper">
     <div class="sticker">🎁 🎀 💝</div>
     <h2>Little Gifts For You</h2>
@@ -949,12 +722,12 @@
       </div>
     </div>
     <p id="giftMessage"></p>
-    <button onclick="goTo(8)">Next page →</button>
+    <button onclick="goTo(6)">Next page →</button>
   </div>
 </section>
 
-<!-- PAGE 8: CERTIFICATE -->
-<section class="page" id="page8">
+<!-- PAGE 6: CERTIFICATE -->
+<section class="page" id="page6">
   <div class="paper certificate">
     <div class="sticker">🏆 💙 ✨</div>
     <h2>Certificate of Appreciation</h2>
@@ -965,12 +738,12 @@
     <p>Presented with lots of happiness and affection.</p>
     <div class="cert-seal"><span>★</span>Official<br>2026</div>
     <div class="sign" style="margin-top:4px;">Aditya</div>
-    <button onclick="goTo(9)">One last surprise →</button>
+    <button onclick="goTo(7)">One last surprise →</button>
   </div>
 </section>
 
-<!-- PAGE 9: FINALE -->
-<section class="page" id="page9">
+<!-- PAGE 7: FINALE -->
+<section class="page" id="page7">
   <div class="paper">
     <div class="sticker">🎆 🎉 💖</div>
     <h1>Happy New Year!</h1>
@@ -991,12 +764,10 @@
   <button onclick="goTo(5)">5</button>
   <button onclick="goTo(6)">6</button>
   <button onclick="goTo(7)">7</button>
-  <button onclick="goTo(8)">8</button>
-  <button onclick="goTo(9)">9</button>
 </nav>
 
 <script>
-  const TOTAL_PAGES = 9;
+  const TOTAL_PAGES = 7;
   let currentPage = 1;
   let fallingTimer = null;
 
@@ -1025,7 +796,7 @@
       btn.classList.toggle('active', idx + 1 === number);
     });
     currentPage = number;
-    if (number !== 9) stopFireworks();
+    if (number !== 7) stopFireworks();
   }
 
   document.addEventListener('keydown', (e) => {
@@ -1081,17 +852,7 @@
     }
   }
 
-  /* --- Page 6: Vinyl Spin Sync --- */
-  function initAudioVinyl() {
-    const audio = document.getElementById('song');
-    const vinyl = document.getElementById('vinylDisc');
-    if (!audio || !vinyl) return;
-    audio.addEventListener('play', () => vinyl.classList.add('playing'));
-    audio.addEventListener('pause', () => vinyl.classList.remove('playing'));
-    audio.addEventListener('ended', () => vinyl.classList.remove('playing'));
-  }
-
-  /* --- Page 7: Gifts --- */
+  /* --- Page 5: Gifts --- */
   const giftMessages = [
     "You deserve all the happiness in the world! ✨",
     "Sending you a thousand virtual flowers! 💐",
@@ -1107,7 +868,7 @@
     document.getElementById('giftMessage').textContent = giftMessages[number - 1];
   }
 
-  /* --- Page 9: Canvas Fireworks & Falling Emoji Shower --- */
+  /* --- Page 7: Canvas Fireworks & Falling Emoji Shower --- */
   const canvas = document.getElementById('fxCanvas');
   const ctx = canvas.getContext('2d');
   let particles = [];
@@ -1211,7 +972,6 @@
 
   window.onload = function () {
     initAmbientBackground();
-    initAudioVinyl();
   };
 </script>
 
